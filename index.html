@@ -101,3 +101,5 @@ function importData(e){const f=e.target.files[0];if(!f)return;const r=new FileRe
 render();
 </script>
 </body></html>
+status.textContent='Recording ready.\nAdd a note and save it below.';
+r.onerror=()=>document.getElementById('speechStatus').textContent='Speech recognition stopped.\nCheck microphone permission.';
